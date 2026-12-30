@@ -15,14 +15,23 @@ MENU = """
 
 
 def afficher(livres):
-    """Affiche une liste de livres numérotée à partir de 1."""
+    """Affiche une liste de livres numérotée à partir de 1, triée par année."""
     if not livres:
         print("Aucun livre à afficher.")
-    for numero, livre in enumerate(livres, start=1):
+        return
+
+    livres_tries = sorted(
+        livres,
+        key=lambda livre: (
+            livre.get("annee") is None or livre.get("annee") == "",
+            str(livre.get("annee") or ""),
+        ),
+    )
+
+    for numero, livre in enumerate(livres_tries, start=1):
         annee = livre["annee"] or "année inconnue"
         etat = "lu" if livre["lu"] else "à lire"
         print(f"{numero}. {livre['titre']} - {livre['auteur']} ({annee}) [{etat}]")
-
 
 def choisir(livres):
     """Demande un numéro et renvoie le livre choisi, ou None."""
