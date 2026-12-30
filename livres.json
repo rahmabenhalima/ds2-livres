@@ -1,0 +1,23 @@
+[
+  {
+    "id": "/works/OL1230613W",
+    "titre": "L’étranger",
+    "auteur": "Albert Camus",
+    "annee": 1942,
+    "lu": true
+  },
+  {
+    "id": "/works/OL1168083W",
+    "titre": "1984",
+    "auteur": "George Orwell",
+    "annee": 1949,
+    "lu": false
+  },
+  {
+    "id": "/works/OL1063588W",
+    "titre": "Les Misérables",
+    "auteur": "Victor Hugo",
+    "annee": 1862,
+    "lu": false
+  }
+]
