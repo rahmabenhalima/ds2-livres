@@ -16,7 +16,9 @@ MENU = """
 
 def afficher(livres):
     """Affiche une liste de livres numérotée à partir de 1, triée par année."""
-    if not livres:
+    if not livres:3
+
+    
         print("Aucun livre à afficher.")
         return
 

@@ -6,7 +6,7 @@ cherchés avec l'API [Open Library](https://openlibrary.org/dev/docs/api/search)
 
 ## Équipe
 
-- À COMPLÉTER (noms des 3 ou 4 membres)
+- rahma ben halima , saja sayedi, adem salhi , oussama zammeli
 
 ## Installation et lancement
 
